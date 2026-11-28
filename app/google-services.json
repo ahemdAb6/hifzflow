@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182819424347",
+    "project_id": "hifzflow-cf194",
+    "storage_bucket": "hifzflow-cf194.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182819424347:android:e348436a511c8b913c977e",
+        "android_client_info": {
+          "package_name": "com.example.hifzflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdEKnC8ZD_GJdFxAbNgCVUckhhiczeQts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
